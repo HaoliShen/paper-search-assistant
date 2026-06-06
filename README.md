@@ -55,6 +55,7 @@ backend_algo/   Algorithm backend source code and Python dependencies
 frontend/       Vue frontend source code and npm dependencies manifest
 docs/           Project development document, running manual, and figures
 README.md       This bilingual project overview
+LICENSE         MIT open-source license
 .gitignore      Runtime data and dependency ignore rules
 ```
 
@@ -64,6 +65,7 @@ backend_algo/   算法后端源码和 Python 依赖说明
 frontend/       Vue 前端源码和 npm 依赖清单
 docs/           项目开发文档、项目运行手册和图表
 README.md       当前中英双语项目说明
+LICENSE         MIT 开源许可证
 .gitignore      运行数据和依赖目录忽略规则
 ```
 
